@@ -4,7 +4,7 @@ game 'gta5'
 name 'whip_media_map'
 author 'Whippy'
 description 'whip\'s map: the pause menu\'s 3D map, GTA\'s blip icons and the HUD radar\'s tiles.'
-version '1.0.0'
+version '1.1.0'
 whip_updates 'WHIPFX/whip_media_map'   -- whip_core checks this repository's releases for a newer version
 lua54 'yes'
 
