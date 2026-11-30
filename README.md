@@ -11,6 +11,7 @@ from whip_core so its updates stay small: a player downloads each pack once, and
 | Folder | What |
 | --- | --- |
 | `map/whip-map3d.js` | The 3D map shown in the pause menu and the `/whip` panel |
+| `map/real` | GTA's own buildings, bridges and hills for the 3D map when it's tilted: `std.js` the whole island, `hi/` finer detail for the High setting |
 | `img/blips` | 927 blip icons, `<sprite id>.webp` |
 | `stream`, `stream_enhanced` | The radar's six map tiles: `stream/` for FiveM Legacy, `stream_enhanced/` for GTA V Enhanced |
 | `map/whip`, `map/gtav-map.js` | The 2D map that whip_core's map tools make the radar tiles from. Players don't download it |
